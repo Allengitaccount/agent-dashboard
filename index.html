@@ -10,9 +10,10 @@
   h1{font-size:22px;font-weight:700;letter-spacing:.5px}
   .date{color:var(--sub);font-size:13px}
   .sub{color:var(--sub);font-size:13px;margin-bottom:20px}
-  .statusbar{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+  .statusbar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
   .pill{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;display:flex;align-items:center;gap:7px}
   .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .summary{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 20px;font-size:14px;color:#374151;margin-bottom:16px}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:26px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
   .k{font-size:12px;color:var(--sub);margin-bottom:6px}
@@ -23,50 +24,33 @@
   .panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px}
   .panel .lbl{font-size:12px;color:var(--sub);font-weight:700;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.5px}
   .panel .lbl:first-child{margin-top:0}
+  .rv{font-size:14px;color:#374151;line-height:1.75}
   .list li{list-style:none;padding:7px 0;font-size:14px;display:flex;gap:10px;border-bottom:1px solid #f3f4f6}
   .list li:last-child{border-bottom:0}
   .list .ic{color:var(--accent);font-weight:700}
+  .todo-list li{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #f3f4f6}
+  .todo-list li:last-child{border-bottom:0}
+  .todo-list .tt{font-size:14px;font-weight:600}
+  .todo-list .tm{font-size:12px;color:var(--sub);margin-top:2px}
+  .todo-list .empty{color:var(--sub);font-size:13px}
   .tl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 0}
   .step{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #f0f1f3}
   .step:last-child{border-bottom:0}
   .badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:8px;white-space:nowrap}
   .done{background:#ecfdf5;color:var(--good)} .doing{background:#eff6ff;color:var(--accent)} .todo{background:#f3f4f6;color:var(--sub)}
   .step .t{font-size:14px;font-weight:600} .step .d{font-size:12px;color:var(--sub);margin-top:2px}
-  .qing{background:var(--warmbg);border:1px solid #fde68a;border-radius:14px;padding:20px 24px}
+  .qing{background:var(--warmbg);border:1px solid #fde68a;border-radius:14px;padding:22px 26px}
   .qing .cat{display:inline-block;font-size:11px;font-weight:700;color:var(--warm);background:#fef3c7;padding:2px 10px;border-radius:8px;margin-bottom:10px}
-  .qing .qt{font-size:16px;font-weight:700;margin-bottom:8px;color:#78350f}
-  .qing .qb{font-size:14px;color:#4b3b1f;line-height:1.8}
+  .qing .qt{font-size:18px;font-weight:700;margin-bottom:10px;color:#78350f}
+  .qing .qb{font-size:15px;color:#4b3b1f;line-height:1.85}
   .qing .qd{font-size:12px;color:#a16207;margin-top:12px;text-align:right}
   .foot{text-align:center;color:#9ca3af;font-size:12px;margin-top:28px}
 </style></head>
 <body><div class="wrap">
   <div class="top"><h1>工作看板</h1><div class="date">2026-12-06</div></div>
-  <div class="sub">Agent 工作进展 · 每日自动更新</div>
+  <div class="sub">青鸾 · 每日中枢</div>
 
-  <div class="statusbar">
-    <div class="pill"><span class="dot"></span>当前阶段：检索能力升级</div>
-    <div class="pill">总进度：约 25%</div>
-    <div class="pill">目标：可高效调入调出的知识基座</div>
-  </div>
-
-  <div class="grid"><div class="card"><div class="k">检索召回率 @5</div><div class="v">47.5%</div><div class="up">↑ 15% → 47.5%（3.2 倍）</div></div><div class="card"><div class="k">项目类</div><div class="v">6/6</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">市场类</div><div class="v">4/4</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">来函类</div><div class="v">3/8</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">平均检索延迟</div><div class="v">0.61s</div><div class="up" style="color:#6b7280">基线 0.50s</div></div></div>
-
-  <h2>涌忆体 · 每日进展</h2>
-  <div class="panel">
-    <div class="lbl">建设进度（2026-12-06）</div>
-    <ul class="list"><li><span class="ic">●</span>结构化专题表接入检索上线（报价/来函/项目/市场四类）</li><li><span class="ic">●</span>40 题复测：召回率 15% → 47.5%，项目/市场/来函三类从 0 大幅提升</li><li><span class="ic">●</span>修复副作用：结构化命中不再挤掉语义召回</li></ul>
-    <div class="lbl">存在瓶颈</div>
-    <ul class="list"><li><span class="ic">●</span>报价表数据质量差（供应商未识别），需治理</li></ul>
-    <div class="lbl">后续计划</div>
-    <ul class="list"><li><span class="ic">→</span>修报价表数据质量（供应商 / 金额识别回填）</li><li><span class="ic">→</span>混合检索融合增强（RRF 倒数排名融合）</li></ul>
-    <div class="lbl">所需资源</div>
-    <ul class="list"><li><span class="ic">●</span>无</li></ul>
-  </div>
-
-  <h2>路线图</h2>
-  <div class="tl"><div class="step"><span class="badge done">✅ 完成</span><div><div class="t">阶段0 · 检索评测基线</div><div class="d">40 题评测集 + 基线指标（召回率 15%）</div></div></div><div class="step"><span class="badge doing">▶ 进行中</span><div><div class="t">阶段1 · 检索融合</div><div class="d">结构化专题接入已完成；数据治理、混合检索融合待做</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段2 · 记忆生命周期</div><div class="d">记忆巩固 / 重要性打分 / 社区摘要 / 反思</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段3 · 深度与消费</div><div class="d">图-向量统一检索 / 多模态 / 消费闭环强化</div></div></div></div>
-
-  <h2>青鸾 · 非工作启发</h2>
+  <h2>青鸾 · 今日启发</h2>
   <div class="qing">
     <span class="cat">哲学</span>
     <div class="qt">无用之树活得最久</div>
@@ -74,5 +58,22 @@
     <div class="qd">2026-12-06</div>
   </div>
 
-  <div class="foot">由小艺自动更新 · 每日 09:00 涌忆体进展 · 每周一/三/五 07:00 青鸾</div>
+  <h2>总体概述</h2>
+  <div class="statusbar">
+    <div class="pill"><span class="dot"></span>当前阶段：检索能力升级</div>
+    <div class="pill">总进度：约 25%</div>
+    <div class="pill">目标：可高效调入调出的知识基座</div>
+  </div>
+  <div class="summary">主攻方向：涌忆体检索能力升级，阶段1（检索融合）进行中，整体进度约 25%。昨日 CMS 综合维护报价四项澄清已闭环答复。</div>
+  <div class="grid"><div class="card"><div class="k">检索召回率 @5</div><div class="v">47.5%</div><div class="up">↑ 15% → 47.5%（3.2 倍）</div></div><div class="card"><div class="k">项目类</div><div class="v">6/6</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">市场类</div><div class="v">4/4</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">来函类</div><div class="v">3/8</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">平均检索延迟</div><div class="v">0.61s</div><div class="up" style="color:#6b7280">基线 0.50s</div></div></div>
+
+  <h2>昨日复盘 · 2026-12-05</h2>
+  <div class="panel"><div class="lbl">主要进展</div><div class="rv">CMS 综合维护报价四项澄清逐条答复：维保年限 5+5 分两段定价、费率口径不含 GST（LTA 项目惯例）、人天费率含 CPF 与差旅、服务范围与 DLP/LTSS 接口口径确认。</div><div class="lbl">做得好</div><div class="rv">报价口径先对齐业主惯例再答，六轮问答当天闭环，没有留悬而未决的口子。</div><div class="lbl">待改进</div><div class="rv">澄清结论还散在对话里，待沉淀进报价模板的假设条款，避免下次同类项目重复确认。</div></div>
+
+  <h2>待办</h2>
+  <div class="panel"><ul class="todo-list"><li><span class="badge doing">▶ 进行中</span><div class="td"><div class="tt">CMS 综合维护报价四项澄清 — 整理定稿并回复</div><div class="tm">报价 · 剩 4 天 · 截止 2026-12-10</div></div></li><li><span class="badge todo">待启动</span><div class="td"><div class="tt">境外旅行意外险保单续保（新加坡等 11 国）</div><div class="tm">保险 · 剩 58 天 · 截止 2027-02-02</div></div></li></ul></div>
+
+  <h2>专项 · 涌忆体</h2><div class="panel"><div class="lbl">建设进度（2026-12-06）</div><ul class="list"><li><span class="ic">●</span>结构化专题表接入检索上线（报价/来函/项目/市场四类）</li><li><span class="ic">●</span>40 题复测：召回率 15% → 47.5%，项目/市场/来函三类从 0 大幅提升</li><li><span class="ic">●</span>修复副作用：结构化命中不再挤掉语义召回</li></ul><div class="lbl">存在瓶颈</div><ul class="list"><li><span class="ic">●</span>报价表数据质量差（供应商未识别），需治理</li></ul><div class="lbl">后续计划</div><ul class="list"><li><span class="ic">→</span>修报价表数据质量（供应商 / 金额识别回填）</li><li><span class="ic">→</span>混合检索融合增强（RRF 倒数排名融合）</li></ul><div class="lbl">所需资源</div><ul class="list"><li><span class="ic">●</span>无</li></ul></div><div class="tl" style="margin-top:12px"><div class="step"><span class="badge done">✅ 完成</span><div><div class="t">阶段0 · 检索评测基线</div><div class="d">40 题评测集 + 基线指标（召回率 15%）</div></div></div><div class="step"><span class="badge doing">▶ 进行中</span><div><div class="t">阶段1 · 检索融合</div><div class="d">结构化专题接入已完成；数据治理、混合检索融合待做</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段2 · 记忆生命周期</div><div class="d">记忆巩固 / 重要性打分 / 社区摘要 / 反思</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段3 · 深度与消费</div><div class="d">图-向量统一检索 / 多模态 / 消费闭环强化</div></div></div></div>
+
+  <div class="foot">由小艺自动更新 · 每日 09:00 总体/复盘/待办 · 每日 22:00 复盘入看板 · 每周一/三/五 07:00 青鸾启发</div>
 </div></body></html>
