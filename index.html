@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工作看板</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#1a1d24;--sub:#6b7280;--line:#e5e7eb;--accent:#2563eb;--good:#059669;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);padding:28px 20px;line-height:1.5}
+  .wrap{max-width:920px;margin:0 auto}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:6px;flex-wrap:wrap;gap:8px}
+  h1{font-size:22px;font-weight:700;letter-spacing:.5px}
+  .date{color:var(--sub);font-size:13px}
+  .sub{color:var(--sub);font-size:13px;margin-bottom:20px}
+  .statusbar{display:flex;gap:10px;margin-bottom:22px;flex-wrap:wrap}
+  .pill{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;display:flex;align-items:center;gap:7px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .k{font-size:12px;color:var(--sub);margin-bottom:6px}
+  .v{font-size:26px;font-weight:700}
+  .v small{font-size:13px;font-weight:500;color:var(--sub)}
+  .up{color:var(--good);font-size:13px;font-weight:600}
+  h2{font-size:15px;font-weight:700;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:4px;height:15px;background:var(--accent);border-radius:2px}
+  .tl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 0}
+  .step{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #f0f1f3}
+  .step:last-child{border-bottom:0}
+  .badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:8px;white-space:nowrap}
+  .done{background:#ecfdf5;color:var(--good)}
+  .doing{background:#eff6ff;color:var(--accent)}
+  .todo{background:#f3f4f6;color:var(--sub)}
+  .step .t{font-size:14px;font-weight:600}
+  .step .d{font-size:12px;color:var(--sub);margin-top:2px}
+  .list{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px}
+  .list li{list-style:none;padding:9px 0;border-bottom:1px solid #f3f4f6;font-size:14px;display:flex;gap:10px}
+  .list li:last-child{border-bottom:0}
+  .list .ic{color:var(--accent);font-weight:700}
+  .foot{text-align:center;color:#9ca3af;font-size:12px;margin-top:28px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><h1>工作看板</h1><div class="date">2026-12-06</div></div>
+  <div class="sub">Agent 工作进展 · 每日自动更新</div>
+
+  <div class="statusbar">
+    <div class="pill"><span class="dot"></span>当前阶段：检索能力升级</div>
+    <div class="pill">总进度：约 25%</div>
+    <div class="pill">目标：可高效调入调出的知识基座</div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><div class="k">检索召回率 @5</div><div class="v">47.5%</div><div class="up">↑ 15% → 47.5%（3.2 倍）</div></div>
+    <div class="card"><div class="k">项目类</div><div class="v">6/6</div><div class="up">↑ 从 0 命中</div></div>
+    <div class="card"><div class="k">市场类</div><div class="v">4/4</div><div class="up">↑ 从 0 命中</div></div>
+    <div class="card"><div class="k">来函类</div><div class="v">3/8</div><div class="up">↑ 从 0 命中</div></div>
+    <div class="card"><div class="k">平均检索延迟</div><div class="v">0.61<small>s</small></div><div class="up" style="color:#6b7280">基线 0.50s</div></div>
+  </div>
+
+  <h2>路线图</h2>
+  <div class="tl">
+    <div class="step"><span class="badge done">✅ 完成</span><div><div class="t">阶段0 · 检索评测基线</div><div class="d">40 题评测集 + 基线指标（召回率 15%）</div></div></div>
+    <div class="step"><span class="badge doing">▶ 进行中</span><div><div class="t">阶段1 · 检索融合</div><div class="d">结构化专题接入已完成；数据治理、混合检索融合待做</div></div></div>
+    <div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段2 · 记忆生命周期</div><div class="d">记忆巩固 / 重要性打分 / 社区摘要 / 反思</div></div></div>
+    <div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段3 · 深度与消费</div><div class="d">图-向量统一检索 / 多模态 / 消费闭环强化</div></div></div>
+  </div>
+
+  <h2>今日进展</h2>
+  <div class="list"><ul>
+    <li><span class="ic">●</span>结构化专题表接入检索上线（报价/来函/项目/市场四类）</li>
+    <li><span class="ic">●</span>40 题复测：召回率 15% → 47.5%，项目/市场/来函三类从 0 大幅提升</li>
+    <li><span class="ic">●</span>修复副作用：结构化命中不再挤掉语义召回</li>
+    <li><span class="ic" style="color:#d97706">●</span>遗留：报价表数据质量差，需治理</li>
+  </ul></div>
+
+  <h2>下一步</h2>
+  <div class="list"><ul>
+    <li><span class="ic">→</span>修报价表数据质量（供应商 / 金额识别回填）</li>
+    <li><span class="ic">→</span>混合检索融合增强（RRF 倒数排名融合）</li>
+  </ul></div>
+
+  <div class="foot">由小艺每日 09:00 自动更新</div>
+</div>
+</body>
+</html>
