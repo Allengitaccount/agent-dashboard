@@ -47,7 +47,7 @@
   .foot{text-align:center;color:#9ca3af;font-size:12px;margin-top:28px}
 </style></head>
 <body><div class="wrap">
-  <div class="top"><h1>工作看板</h1><div class="date">2026-12-06</div></div>
+  <div class="top"><h1>工作看板</h1><div class="date">2026-12-07</div></div>
   <div class="sub">青鸾 · 每日中枢</div>
 
   <h2>青鸾 · 今日启发</h2>
@@ -61,19 +61,19 @@
   <h2>总体概述</h2>
   <div class="statusbar">
     <div class="pill"><span class="dot"></span>当前阶段：检索能力升级</div>
-    <div class="pill">总进度：约 25%</div>
+    <div class="pill">总进度：约 28%</div>
     <div class="pill">目标：可高效调入调出的知识基座</div>
   </div>
-  <div class="summary">主攻方向：涌忆体检索能力升级，阶段1（检索融合）进行中，整体进度约 25%。昨日 CMS 综合维护报价四项澄清已闭环答复。</div>
-  <div class="grid"><div class="card"><div class="k">检索召回率 @5</div><div class="v">47.5%</div><div class="up">↑ 15% → 47.5%（3.2 倍）</div></div><div class="card"><div class="k">项目类</div><div class="v">6/6</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">市场类</div><div class="v">4/4</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">来函类</div><div class="v">3/8</div><div class="up">↑ 从 0 命中</div></div><div class="card"><div class="k">平均检索延迟</div><div class="v">0.61s</div><div class="up" style="color:#6b7280">基线 0.50s</div></div></div>
+  <div class="summary">主攻方向：涌忆体检索能力升级，阶段1（检索融合）进行中，整体进度约 28%。昨日命题抽取质量诊断完成：629 条命题中 21% 不合格、21% 重复，短问法检索 16% 槽位被坏命题占用，修复方案待批。</div>
+  <div class="grid"><div class="card"><div class="k">答案级召回 @5</div><div class="v">97.5%</div><div class="up">↑ 90% → 97.5%（39/40）</div></div><div class="card"><div class="k">命题不合格率</div><div class="v">21.0%</div><div class="up">132/629 行，待修复</div></div><div class="card"><div class="k">命题重复冗余</div><div class="v">20.8%</div><div class="up">131/629 行</div></div><div class="card"><div class="k">短问法命题污染</div><div class="v">16.3%</div><div class="up">16/98 槽位，待修复</div></div><div class="card"><div class="k">平均检索延迟</div><div class="v">0.6s</div><div class="up" style="color:#6b7280">基线 0.50s</div></div></div>
 
   <h2>昨日复盘 · 2026-12-06</h2>
   <div class="panel"><div class="lbl">主要进展</div><div class="rv">涌忆体当日两条提案全闭环：结构化搜索接入 total_amount 与价格基准表，答案级召回 95.0%→97.5%（39/40）。</div><div class="lbl">做得好</div><div class="rv">提案不留隔夜账：入账当天即排顺序、当场做完，闭环带证据（脚本3场景测试、评测前后对比、备份路径）。</div><div class="lbl">待改进</div><div class="rv">剩2题（含变更总额、司机报价）失败根因是数字事实只在对话文本、无结构化归宿，先只读溯源再改代码。</div><div class="lbl">对标差距</div><div class="rv">学习进化：标杆有失败回写与睡眠期整理，我方夜间管道只抽取入库，缺「失败→策略」自动回写一环。</div></div>
 
   <h2>待办</h2>
-  <div class="panel"><ul class="todo-list"><li><span class="badge doing">▶ 进行中</span><div class="td"><div class="tt">CMS 综合维护报价四项澄清 — 整理定稿并回复</div><div class="tm">报价 · 剩 4 天 · 截止 2026-12-10</div></div></li><li><span class="badge todo">待启动</span><div class="td"><div class="tt">境外旅行意外险保单续保（新加坡等 11 国）</div><div class="tm">保险 · 剩 58 天 · 截止 2027-02-02</div></div></li></ul></div>
+  <div class="panel"><ul class="todo-list"><li><span class="badge doing">▶ 进行中</span><div class="td"><div class="tt">综合维护报价四项澄清（人力 / 材料 / 服务范围 / DLP 与 LTSS 接口）— 整理定稿并回复</div><div class="tm">报价 · 剩 3 天 · 截止 2026-12-10</div></div></li><li><span class="badge todo">待启动</span><div class="td"><div class="tt">境外旅行意外险保单续保（11 国）</div><div class="tm">保险 · 剩 57 天 · 截止 2027-02-02</div></div></li></ul></div>
 
-  <h2>专项 · 涌忆体</h2><div class="panel"><div class="lbl">建设进度（2026-12-06）</div><ul class="list"><li><span class="ic">●</span>结构化专题表接入检索上线（报价/来函/项目/市场四类）</li><li><span class="ic">●</span>40 题复测：召回率 15% → 47.5%，项目/市场/来函三类从 0 大幅提升</li><li><span class="ic">●</span>修复副作用：结构化命中不再挤掉语义召回</li></ul><div class="lbl">存在瓶颈</div><ul class="list"><li><span class="ic">●</span>报价表数据质量差（供应商未识别），需治理</li></ul><div class="lbl">后续计划</div><ul class="list"><li><span class="ic">→</span>修报价表数据质量（供应商 / 金额识别回填）</li><li><span class="ic">→</span>混合检索融合增强（RRF 倒数排名融合）</li></ul><div class="lbl">所需资源</div><ul class="list"><li><span class="ic">●</span>无</li></ul></div><div class="tl" style="margin-top:12px"><div class="step"><span class="badge done">✅ 完成</span><div><div class="t">阶段0 · 检索评测基线</div><div class="d">40 题评测集 + 基线指标（召回率 15%）</div></div></div><div class="step"><span class="badge doing">▶ 进行中</span><div><div class="t">阶段1 · 检索融合</div><div class="d">结构化专题接入已完成；数据治理、混合检索融合待做</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段2 · 记忆生命周期</div><div class="d">记忆巩固 / 重要性打分 / 社区摘要 / 反思</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段3 · 深度与消费</div><div class="d">图-向量统一检索 / 多模态 / 消费闭环强化</div></div></div></div>
+  <h2>专项 · 涌忆体</h2><div class="panel"><div class="lbl">建设进度（2026-12-07）</div><ul class="list"><li><span class="ic">●</span>命题抽取质量只读诊断完成：629 条命题中 132 行不合格（21.0%）、131 行重复（20.8%），可用去重文本 441 条</li><li><span class="ic">●</span>新增短问法污染探针：98 个命题槽位中 16 个为「. / ,」坏命题（16.3%），变更令类问题 top 槽位全坏</li><li><span class="ic">●</span>定位根因到写入端：仅挡空串，无占位符/纯数字/超短校验，条款号被当答案值，去重键失效</li></ul><div class="lbl">存在瓶颈</div><ul class="list"><li><span class="ic">●</span>写入端缺值质量闸门与幂等去重，历史脏数据已进库</li><li><span class="ic">●</span>条款号混入命题值，导致「有行无答案」</li></ul><div class="lbl">后续计划</div><ul class="list"><li><span class="ic">→</span>待批：写入闸门 + 幂等去重 + clause_ref 修正 + 存量归档（不删行）</li><li><span class="ic">→</span>待批：8 份核心合同重抽，实质率提到 80% 以上，随后跑评测准入</li></ul><div class="lbl">所需资源</div><ul class="list"><li><span class="ic">●</span>需批准方案 C 的 R1–R6（约 1.2 天，含备份与 dry-run）</li></ul></div><div class="tl" style="margin-top:12px"><div class="step"><span class="badge done">✅ 完成</span><div><div class="t">阶段0 · 检索评测基线</div><div class="d">40 题评测集 + 双轨指标（答案级 97.5% / id 命中 47.5%）</div></div></div><div class="step"><span class="badge doing">▶ 进行中</span><div><div class="t">阶段1 · 检索融合</div><div class="d">专题表接入、污染金额清理、来函去重、价格基准入检索已完成；命题质量修复待批</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段2 · 记忆生命周期</div><div class="d">记忆巩固 / 重要性打分 / 社区摘要 / 反思</div></div></div><div class="step"><span class="badge todo">待启动</span><div><div class="t">阶段3 · 深度与消费</div><div class="d">图-向量统一检索 / 多模态 / 消费闭环强化</div></div></div></div>
 
   <div class="foot">由小艺自动更新 · 每日 09:00 总体/复盘/待办 · 每日 22:00 复盘入看板 · 每周一/三/五 07:00 青鸾启发</div>
 </div></body></html>
