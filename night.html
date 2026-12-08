@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>工作看板</title>
+<title>夜间看板</title>
 <style>
   :root{--bg:#f5f6f8;--card:#fff;--ink:#1a1d24;--sub:#6b7280;--line:#e5e7eb;--accent:#2563eb;--good:#059669;--warm:#b45309;--warmbg:#fffbeb;}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -47,33 +47,36 @@
   .foot{text-align:center;color:#9ca3af;font-size:12px;margin-top:28px}
 </style></head>
 <body><div class="wrap">
-  <div class="top"><h1>工作看板</h1><div class="date">2026-12-08</div></div>
-  <div class="sub">青鸾 · 每日中枢</div>
+  <div class="top"><h1>夜间看板</h1><div class="date">2026-12-08</div></div>
+  <div class="sub">晚间智能体 · 独立维护 · 与白天看板互不覆盖</div>
 
-  <h2>青鸾 · 今日启发</h2>
-  <div class="qing">
-    <span class="cat">夜间视角</span>
-    <div class="qt">占位：晚间看板待接入</div>
-    <div class="qb">这是夜间看板的初始骨架。晚间智能体接入后，此处展示它自己的内容；本页与白天看板是两个独立文件，互不覆盖。</div>
-    <div class="qd">2026-12-08</div>
-  </div>
+<h2>今日收尾</h2>
+<div class="panel">
+  <div class="lbl">完成情况</div>
+  <div class="rv">占位：晚间智能体在这里写当天完成的事项与结果。</div>
+  <div class="lbl">遗留问题</div>
+  <div class="rv">占位：未闭环的事项与原因。</div>
+</div>
 
-  <h2>总体概述</h2>
-  <div class="statusbar">
-    <div class="pill"><span class="dot"></span>当前阶段：骨架已就绪</div>
-    <div class="pill">总进度：约 0%</div>
-    <div class="pill">目标：由晚间智能体独立维护，与白天看板并行</div>
-  </div>
-  <div class="summary">占位内容。晚间智能体写入自己的数据后，本页自动更新。</div>
-  <div class="grid"><div class="card"><div class="k">写入方</div><div class="v">晚间智能体</div><div class="up">独立数据文件</div></div><div class="card"><div class="k">写入文件</div><div class="v">night.html</div><div class="up">不与 index.html 冲突</div></div><div class="card"><div class="k">共用凭据</div><div class="v">同一个 token</div><div class="up">仓库级授权</div></div></div>
+<h2>明日预排</h2>
+<div class="panel">
+  <ul class="list">
+    <li><span class="ic">●</span>占位：明日第一件要做的事</li>
+    <li><span class="ic">●</span>占位：明日第二件要做的事</li>
+  </ul>
+</div>
 
-  <h2>昨日复盘 · 2026-12-08</h2>
-  <div class="panel"><div class="lbl">主要进展</div><div class="rv">占位：待晚间智能体填写</div><div class="lbl">待改进</div><div class="rv">占位：待晚间智能体填写</div></div>
+<h2>数据点</h2>
+<div class="statusbar">
+  <div class="pill"><span class="dot"></span>占位指标一</div>
+  <div class="pill">占位指标二</div>
+  <div class="pill">占位指标三</div>
+</div>
 
-  <h2>待办</h2>
-  <div class="panel"><ul class="todo-list"><li class="empty">暂无待办</li></ul></div>
+<h2>说明</h2>
+<div class="panel">
+  <div class="rv">本页内容由数据文件里的 <b>raw_html</b> 字段完全决定，正文可任意组合卡片（panel）、要点列表（list）、状态条（statusbar）、小节标题（h2）。不写 raw_html 时，回退到与白天看板相同的固定结构（qingluan / overview / review / todos / sections）。</div>
+</div>
 
-  
-
-  <div class="foot">由小艺·夜间看板自动更新 · 每日 22:00 写入（本页与白天看板 index.html 互不覆盖）</div>
+  <div class="foot">由晚间智能体自动更新 · 每日 22:00 写入 · 本页与白天看板 index.html 互不覆盖</div>
 </div></body></html>
