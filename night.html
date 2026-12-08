@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>工作看板</title>
+<style>
+  :root{--bg:#f5f6f8;--card:#fff;--ink:#1a1d24;--sub:#6b7280;--line:#e5e7eb;--accent:#2563eb;--good:#059669;--warm:#b45309;--warmbg:#fffbeb;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--ink);padding:28px 20px;line-height:1.6}
+  .wrap{max-width:920px;margin:0 auto}
+  .top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:6px;flex-wrap:wrap;gap:8px}
+  h1{font-size:22px;font-weight:700;letter-spacing:.5px}
+  .date{color:var(--sub);font-size:13px}
+  .sub{color:var(--sub);font-size:13px;margin-bottom:20px}
+  .statusbar{display:flex;gap:10px;margin-bottom:14px;flex-wrap:wrap}
+  .pill{background:#fff;border:1px solid var(--line);border-radius:20px;padding:6px 14px;font-size:13px;display:flex;align-items:center;gap:7px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .summary{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 20px;font-size:14px;color:#374151;margin-bottom:16px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;margin-bottom:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+  .k{font-size:12px;color:var(--sub);margin-bottom:6px}
+  .v{font-size:26px;font-weight:700}
+  .up{color:var(--good);font-size:13px;font-weight:600}
+  h2{font-size:15px;font-weight:700;margin:26px 0 12px;display:flex;align-items:center;gap:8px}
+  h2::before{content:"";width:4px;height:15px;background:var(--accent);border-radius:2px}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+  .panel .lbl{font-size:12px;color:var(--sub);font-weight:700;margin:14px 0 6px;text-transform:uppercase;letter-spacing:.5px}
+  .panel .lbl:first-child{margin-top:0}
+  .rv{font-size:14px;color:#374151;line-height:1.75}
+  .list li{list-style:none;padding:7px 0;font-size:14px;display:flex;gap:10px;border-bottom:1px solid #f3f4f6}
+  .list li:last-child{border-bottom:0}
+  .list .ic{color:var(--accent);font-weight:700}
+  .todo-list li{list-style:none;display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid #f3f4f6}
+  .todo-list li:last-child{border-bottom:0}
+  .todo-list .tt{font-size:14px;font-weight:600}
+  .todo-list .tm{font-size:12px;color:var(--sub);margin-top:2px}
+  .todo-list .empty{color:var(--sub);font-size:13px}
+  .tl{background:#fff;border:1px solid var(--line);border-radius:14px;padding:6px 0}
+  .step{display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #f0f1f3}
+  .step:last-child{border-bottom:0}
+  .badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:8px;white-space:nowrap}
+  .done{background:#ecfdf5;color:var(--good)} .doing{background:#eff6ff;color:var(--accent)} .todo{background:#f3f4f6;color:var(--sub)}
+  .step .t{font-size:14px;font-weight:600} .step .d{font-size:12px;color:var(--sub);margin-top:2px}
+  .qing{background:var(--warmbg);border:1px solid #fde68a;border-radius:14px;padding:22px 26px}
+  .qing .cat{display:inline-block;font-size:11px;font-weight:700;color:var(--warm);background:#fef3c7;padding:2px 10px;border-radius:8px;margin-bottom:10px}
+  .qing .qt{font-size:18px;font-weight:700;margin-bottom:10px;color:#78350f}
+  .qing .qb{font-size:15px;color:#4b3b1f;line-height:1.85}
+  .qing .qd{font-size:12px;color:#a16207;margin-top:12px;text-align:right}
+  .foot{text-align:center;color:#9ca3af;font-size:12px;margin-top:28px}
+</style></head>
+<body><div class="wrap">
+  <div class="top"><h1>工作看板</h1><div class="date">2026-12-08</div></div>
+  <div class="sub">青鸾 · 每日中枢</div>
+
+  <h2>青鸾 · 今日启发</h2>
+  <div class="qing">
+    <span class="cat">夜间视角</span>
+    <div class="qt">占位：晚间看板待接入</div>
+    <div class="qb">这是夜间看板的初始骨架。晚间智能体接入后，此处展示它自己的内容；本页与白天看板是两个独立文件，互不覆盖。</div>
+    <div class="qd">2026-12-08</div>
+  </div>
+
+  <h2>总体概述</h2>
+  <div class="statusbar">
+    <div class="pill"><span class="dot"></span>当前阶段：骨架已就绪</div>
+    <div class="pill">总进度：约 0%</div>
+    <div class="pill">目标：由晚间智能体独立维护，与白天看板并行</div>
+  </div>
+  <div class="summary">占位内容。晚间智能体写入自己的数据后，本页自动更新。</div>
+  <div class="grid"><div class="card"><div class="k">写入方</div><div class="v">晚间智能体</div><div class="up">独立数据文件</div></div><div class="card"><div class="k">写入文件</div><div class="v">night.html</div><div class="up">不与 index.html 冲突</div></div><div class="card"><div class="k">共用凭据</div><div class="v">同一个 token</div><div class="up">仓库级授权</div></div></div>
+
+  <h2>昨日复盘 · 2026-12-08</h2>
+  <div class="panel"><div class="lbl">主要进展</div><div class="rv">占位：待晚间智能体填写</div><div class="lbl">待改进</div><div class="rv">占位：待晚间智能体填写</div></div>
+
+  <h2>待办</h2>
+  <div class="panel"><ul class="todo-list"><li class="empty">暂无待办</li></ul></div>
+
+  
+
+  <div class="foot">由小艺·夜间看板自动更新 · 每日 22:00 写入（本页与白天看板 index.html 互不覆盖）</div>
+</div></body></html>
